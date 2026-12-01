@@ -14,19 +14,19 @@ public class Breakfast1{
 			result += upperLetters.charAt(lowerIndex);
 			break;
 			}
-			for(upperIndex=0;upperIndex<upperLetters.length();upperIndex++){
+			//for(upperIndex=0;upperIndex<upperLetters.length();upperIndex++){
 
-			if(text.charAt(index) == upperLetters.charAt(upperIndex)){
+			if(text.charAt(index) == upperLetters.charAt(lowerIndex)){
 			result += text.charAt(index);
 			break;
 			}
-			}
+			//}
 
 		}
 			if(text.charAt(index) == ' '){
 			result += ' ';
 			}
-			if(lowerIndex==26 && upperIndex == 26){
+			if(lowerIndex==26 ){
 				result += text.charAt(index);
 			}
 			
