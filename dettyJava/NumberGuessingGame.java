@@ -8,25 +8,25 @@ public class NumberGuessingGame{
 	int answer = 1901;
 	
 	System.out.println("Try and guess the secret number: ");
-	int user_guess = input.nextInt();
+	int userGuess = input.nextInt();
 
-	if(user_guess==answer){
+	if(userGuess==answer){
 	System.out.println("You have defied all odds and gotten the answer on first try");
 	}
 	else{
 		while(true){
-			if(user_guess>answer){
+			if(userGuess>answer){
 			System.out.println("Guess lower broski, your guess is too high");
 			}
-			else if(user_guess<answer){
+			else if(userGuess<answer){
 			System.out.println("Guess higher broski, your guess is too low");
 			}
-			else if(user_guess==answer){
+			else if(userGuess==answer){
 			System.out.println("You have defied all odds and gotten the answer");
 			break;
 			}
 			System.out.println("Try again my guy: ");
-			user_guess = input.nextInt();
+			userGuess = input.nextInt();
 		}
 	}
 
