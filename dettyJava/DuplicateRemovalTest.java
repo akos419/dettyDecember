@@ -1,5 +1,5 @@
 import org.junit.jupiter.api.Test;
-import org.junit.jupiter.api.Assertions;
+import static org.junit.jupiter.api.Assertions.assertArrayEquals;
 
 public class DuplicateRemovalTest{
 
@@ -12,6 +12,6 @@ public class DuplicateRemovalTest{
 	int[] actual = remover.removeDuplicateIn(numbers);
 	int[] expected = {1,2,3};
 
-	Assertions.assertEquals(actual, expected);
+	assertArrayEquals(actual, expected);
 	}
 }
