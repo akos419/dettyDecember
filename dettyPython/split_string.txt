@@ -1,0 +1,34 @@
+
+def splitString(text):
+
+	characters = []
+	count = 0
+
+	for index in range(len(text)):
+		characters.append(text[index])
+
+		if text[index] == ' ':
+			count += 1
+	split = [0] * (count + 1)
+	counter = 0
+
+	for index in range(len(split)):
+		word = ""
+		for letter in range(counter, len(characters)):
+
+			if characters[counter] != ' ':
+				word += characters[counter]
+				counter += 1
+			else:
+				counter += 1
+				break
+
+		split[index] = word
+
+	return split
+
+userInput = input("Enter a sentence: ")
+
+result = splitString(userInput)
+
+print(result)
